@@ -19,7 +19,7 @@ a{color:inherit;text-decoration:none}
 a:hover{color:#F44E24}
 .scl-burger{display:none}
 .scl-contact{transition:background-color .25s ease,box-shadow .25s ease}
-.scl-contact:hover,.scl-contact:focus-visible{color:#FFFFFF !important;background:#1A4466 !important;box-shadow:inset 0 0 0 1px rgba(255,255,255,.35)}
+.scl-contact.scl-all:hover,.scl-contact.scl-all:focus-visible{color:#0C2639 !important;background-color:rgba(255,255,255,.7) !important;box-shadow:inset 0 0 0 2px #0C2639 !important;-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px)}
 .scl-lang{transition:background-color .2s ease}
 .scl-lang:hover,.scl-lang:focus-visible{background:rgba(255,255,255,.14) !important}
 @media (prefers-reduced-motion: reduce){.scl-contact,.scl-lang{transition:none}}
@@ -159,18 +159,19 @@ a:hover{color:#F44E24}
 @media (prefers-reduced-motion: reduce){.scl-faq-item,.scl-faq-a,.scl-faq-arrow svg{transition:none}}
 @media (max-width: 700px){.scl-faq-ap{padding:0 18px 20px !important;font-size:15px !important}}
 .scl-btnO{position:relative;overflow:hidden;isolation:isolate;transition:transform .3s cubic-bezier(.2,.7,.2,1),background-color .25s ease,color .25s ease,box-shadow .25s ease}
-.scl-btnO::before{content:"";position:absolute;inset:-20px;z-index:-1;pointer-events:none;background:radial-gradient(110px circle at var(--mx,50%) var(--my,50%),rgba(255,255,255,.6),rgba(255,255,255,.22) 45%,rgba(255,255,255,0) 80%);filter:blur(10px);opacity:0;transition:opacity .25s ease}
+.scl-btnO::before{content:"";position:absolute;inset:-20px;z-index:-1;pointer-events:none;background:radial-gradient(110px circle at var(--mx,50%) var(--my,50%),rgba(244,78,36,.35),rgba(244,78,36,.12) 45%,rgba(244,78,36,0) 80%);filter:blur(10px);opacity:0;transition:opacity .25s ease}
 .scl-btnO--arrow svg{transform:rotate(90deg);transition:transform .3s ease}
-.scl-btnO:hover,.scl-btnO:focus-visible{color:#F44E24 !important;background:rgba(244,78,36,.4) !important;box-shadow:inset 0 0 0 2px #F44E24;-webkit-backdrop-filter:blur(10px) saturate(140%);backdrop-filter:blur(10px) saturate(140%);transform:scale(1.04)}
+.scl-btnO:hover,.scl-btnO:focus-visible{color:#F44E24 !important;background:rgba(255,255,255,.5) !important;-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);box-shadow:inset 0 0 0 2px #F44E24;transform:scale(1.04)}
 .scl-btnO:hover::before,.scl-btnO:focus-visible::before{opacity:1}
 .scl-btnO--arrow:hover svg,.scl-btnO--arrow:focus-visible svg{transform:rotate(0deg)}
 @media (prefers-reduced-motion: reduce){.scl-btnO,.scl-btnO--arrow svg{transition:none}.scl-btnO:hover{transform:none}}
 .scl-foot-link{transition:color .2s ease}
 .scl-foot-link:hover,.scl-foot-link:focus-visible{color:rgba(255, 255, 255, 0.6) !important;text-decoration:underline !important;text-underline-offset:4px}
 .scl-pech svg,.scl-pech:hover svg,.scl-pech:focus-visible svg{transform:none}
+.scl-pech:hover,.scl-pech:focus-visible{background-color:transparent !important}
 @media (max-width: 1100px){.scl-foot-top{flex-direction:column !important}.scl-foot-pech,.scl-foot-cols{flex:0 0 auto !important;width:100% !important}}
 @media (max-width: 760px){.scl-ctasec{padding:72px 20px 56px !important;min-height:0 !important}.scl-ctasec h2{font-size:48px !important}.scl-ctasec{min-height:0 !important}.scl-ctacar{position:relative !important;left:auto !important;right:auto !important;bottom:auto !important;order:-1;flex:none;align-self:flex-end;width:130% !important;margin:0 calc(-20px - 26%) 24px 0 !important}}
-@media (max-width: 760px){.scl-foot-logo{width:calc(100% + 40px) !important;margin:48px -20px 0 !important}.scl-foot{padding:72px 20px 0 !important}.scl-foot-cols{grid-template-columns:repeat(2,minmax(0,1fr)) !important}}
+@media (max-width: 760px){.scl-foot-logo{width:100% !important;margin:48px 0 20px !important}.scl-foot{padding:72px 20px 0 !important}.scl-foot-cols{grid-template-columns:repeat(2,minmax(0,1fr)) !important}}
 @media (max-width: 420px){.scl-foot-cols{grid-template-columns:1fr !important}.scl-pech{white-space:normal !important}}
 .scl-track,.scl-rev-track{cursor:grab}
 .scl-dragging{cursor:grabbing !important;user-select:none}
@@ -257,8 +258,8 @@ html{scroll-behavior:smooth}
         </a>
           <div class="scl-dd-menu" role="menu" aria-label="Zakelijk Shortlease" style="position: absolute; top: 100%; left: 0; padding-top: 10px; z-index: 20">
             <div style="box-sizing: border-box; min-width: 210px; padding: 6px; display: flex; flex-direction: column; gap: 2px; border-radius: 8px; background: color-mix(in srgb, {{barBg}} 45%, transparent); border: 1px solid {{barLine}}; -webkit-backdrop-filter: blur(22px) saturate(160%); backdrop-filter: blur(22px) saturate(160%)">
-              <a class="scl-navlink" href="Kleinzakelijk.dc.html" style="display: block; padding: 9px 12px; border-radius: 6px">Klein zakelijk</a>
-              <a class="scl-navlink" href="Grootzakelijk.dc.html" style="display: block; padding: 9px 12px; border-radius: 6px">Groot zakelijk</a>
+              <a class="scl-navlink" href="Kleinzakelijk.dc.html" style="display: block; padding: 9px 12px; border-radius: 6px">Kleinzakelijk</a>
+              <a class="scl-navlink" href="Grootzakelijk.dc.html" style="display: block; padding: 9px 12px; border-radius: 6px">Grootzakelijk</a>
             </div>
           </div>
         </div>
@@ -272,8 +273,8 @@ html{scroll-behavior:smooth}
           <svg width="22" height="15" viewBox="0 0 9 6" aria-hidden="true" style="display: {{ flagNl }}; border-radius: 2px; box-shadow: 0 0 0 1px rgba(255,255,255,.35)"><rect width="9" height="2" y="0" fill="#AE1C28"></rect><rect width="9" height="2" y="2" fill="#FFFFFF"></rect><rect width="9" height="2" y="4" fill="#21468B"></rect></svg>
           <svg width="22" height="15" viewBox="0 0 60 30" preserveAspectRatio="xMidYMid slice" aria-hidden="true" style="display: {{ flagEn }}; border-radius: 2px; box-shadow: 0 0 0 1px rgba(255,255,255,.35)"><clipPath id="scl-uk-t"><path d="M30,15 h30 v15 z v15 h-30 z h-30 v-15 z v-15 h30 z"></path></clipPath><rect width="60" height="30" fill="#012169"></rect><path d="M0,0 L60,30 M60,0 L0,30" stroke="#FFFFFF" stroke-width="6"></path><path d="M0,0 L60,30 M60,0 L0,30" clip-path="url(#scl-uk-t)" stroke="#C8102E" stroke-width="4"></path><path d="M30,0 v30 M0,15 h60" stroke="#FFFFFF" stroke-width="10"></path><path d="M30,0 v30 M0,15 h60" stroke="#C8102E" stroke-width="6"></path></svg>
         </button>
-        <a class="scl-contact" href="Contact.dc.html" style="box-sizing: border-box; min-height: 44px; padding: 0 18px; display: inline-flex; align-items: center; border-radius: 8px; background: #0C2639; color: #FFFFFF; font-weight: 700; font-size: 14px; box-shadow: inset 0 0 0 1px rgba(255,255,255,.18)">Contact</a>
-        <a class="scl-cta scl-btnO scl-btnO--arrow" href="#offerte" onMouseMove="{{ allGlow }}" style="box-sizing: border-box; min-height: 44px; padding: 0 18px; display: inline-flex; align-items: center; gap: 10px; border-radius: 8px; background: #F44E24; color: #FFFFFF; font-weight: 700; font-size: 14px">Offerte aanvragen
+        <a class="scl-contact scl-all" onMouseMove="{{ allGlow }}" href="Contact.dc.html" style="box-sizing: border-box; min-height: 44px; padding: 0 18px; display: inline-flex; align-items: center; border-radius: 8px; background: #0C2639; color: #FFFFFF; font-weight: 700; font-size: 14px; box-shadow: inset 0 0 0 1px rgba(255,255,255,.18)">Contact</a>
+        <a class="scl-cta scl-btnO scl-btnO--arrow" href="Offerte.dc.html" onMouseMove="{{ allGlow }}" style="box-sizing: border-box; min-height: 44px; padding: 0 18px; display: inline-flex; align-items: center; gap: 10px; border-radius: 8px; background: #F44E24; color: #FFFFFF; font-weight: 700; font-size: 14px">Offerte aanvragen
           <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 204.44 181.7" fill="currentColor" aria-hidden="true" style="display: block; height: 11px; width: auto"><path d="M129.79,36.36L2.23,152.56l24.46,26.85L168.11,50.59v131.12h36.33v-108.37C204.44,33.67,172.95,1.32,133.59,0H0v36.36h129.79Z"></path></svg>
         </a>
         <button class="scl-burger" type="button" aria-label="Menu openen" style="box-sizing: border-box; width: 44px; height: 44px; padding: 0; align-items: center; justify-content: center; border-radius: 8px; border: 0; background: {{barBg}}; -webkit-backdrop-filter: blur(15px); backdrop-filter: blur(15px); color: inherit; cursor: pointer">
@@ -368,13 +369,22 @@ html{scroll-behavior:smooth}
     <div class="scl-foot-legal" style="margin-top: 32px; padding-top: 20px; border-top: 1px solid rgba(255, 255, 255, 0.35); display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px 32px; font-size: 14px; line-height: 20px; color: #FFFFFF">
       <span>© 2026 Select Car Lease</span>
       <span style="display: flex; flex-wrap: wrap; gap: 8px 24px"><a class="scl-foot-link" href="Privacyverklaring.dc.html" style="color: #FFFFFF; text-decoration: none">Privacyverklaring</a><a class="scl-foot-link" href="AlgemeneVoorwaarden.dc.html" style="color: #FFFFFF; text-decoration: none">Algemene voorwaarden</a><a class="scl-foot-link" href="#" style="color: #FFFFFF; text-decoration: none">Cookies</a></span>
-    </div><svg class="scl-foot-logo" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 738.05 102.56" fill="currentColor" role="img" aria-label="Select" style="display: block; flex: none; width: calc(100% + 64px); height: auto; margin: 64px -32px 0"><path d="M517.51,20.52v61.52h94.87v20.52h-73.95c-22.88,0-41.41-18.53-41.41-41.41v-19.71c0-15.23,8.22-28.55,20.47-35.73,6.15-3.61,13.3-5.68,20.93-5.68h73.97v20.5h-94.87Z"></path><path d="M241.06,24.69v-4.32C241.06,9.12,231.94,0,220.7,0h-53.6c-22.87,0-41.41,18.54-41.41,41.41v19.71c0,22.87,18.54,41.41,41.41,41.41h73.96v-20.52h-78.95l58.44-33.72,10.36-6c6.29-3.64,10.16-10.35,10.16-17.62ZM146.2,67.54v-26.51c0-11.33,9.18-20.51,20.51-20.51h60.91l-7.08,4.07-74.34,42.95Z"></path><path d="M486.75,24.69v-4.32C486.75,9.12,477.64,0,466.4,0h-53.6c-22.87,0-41.41,18.54-41.41,41.41v19.71c0,22.87,18.54,41.41,41.41,41.41h73.96v-20.52h-78.95l58.44-33.72,10.36-6c6.29-3.64,10.16-10.35,10.16-17.62ZM391.9,67.54v-26.51c0-11.33,9.18-20.51,20.51-20.51h60.91l-7.08,4.07-74.34,42.95Z"></path><path d="M366.78,82.02v20.52h-75.39c-22.21-.74-39.98-19-39.98-41.38V0h20.5v82.02h94.87Z"></path><path d="M20.52,20.52v20.5h64.16c16.99,0,30.76,13.77,30.76,30.76h0c0,16.99-13.77,30.76-30.76,30.76H0v-20.5h94.92v-20.5H30.77C13.78,61.54,0,47.76,0,30.77h0C0,13.78,13.78,0,30.77,0h84.67v20.52H20.52Z"></path><g><rect x="695.37" y=".02" width="42.68" height="20.51"></rect><path d="M690.58,41.42v61.12h-20.47V20.52h-47.47V0h26.53c22.87,0,41.41,18.54,41.41,41.41Z"></path></g></svg>
+    </div><svg class="scl-foot-logo" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 738.05 102.56" fill="currentColor" role="img" aria-label="Select" style="display: block; flex: none; width: 100%; height: auto; margin: 64px 0 32px"><path d="M517.51,20.52v61.52h94.87v20.52h-73.95c-22.88,0-41.41-18.53-41.41-41.41v-19.71c0-15.23,8.22-28.55,20.47-35.73,6.15-3.61,13.3-5.68,20.93-5.68h73.97v20.5h-94.87Z"></path><path d="M241.06,24.69v-4.32C241.06,9.12,231.94,0,220.7,0h-53.6c-22.87,0-41.41,18.54-41.41,41.41v19.71c0,22.87,18.54,41.41,41.41,41.41h73.96v-20.52h-78.95l58.44-33.72,10.36-6c6.29-3.64,10.16-10.35,10.16-17.62ZM146.2,67.54v-26.51c0-11.33,9.18-20.51,20.51-20.51h60.91l-7.08,4.07-74.34,42.95Z"></path><path d="M486.75,24.69v-4.32C486.75,9.12,477.64,0,466.4,0h-53.6c-22.87,0-41.41,18.54-41.41,41.41v19.71c0,22.87,18.54,41.41,41.41,41.41h73.96v-20.52h-78.95l58.44-33.72,10.36-6c6.29-3.64,10.16-10.35,10.16-17.62ZM391.9,67.54v-26.51c0-11.33,9.18-20.51,20.51-20.51h60.91l-7.08,4.07-74.34,42.95Z"></path><path d="M366.78,82.02v20.52h-75.39c-22.21-.74-39.98-19-39.98-41.38V0h20.5v82.02h94.87Z"></path><path d="M20.52,20.52v20.5h64.16c16.99,0,30.76,13.77,30.76,30.76h0c0,16.99-13.77,30.76-30.76,30.76H0v-20.5h94.92v-20.5H30.77C13.78,61.54,0,47.76,0,30.77h0C0,13.78,13.78,0,30.77,0h84.67v20.52H20.52Z"></path><g><rect x="695.37" y=".02" width="42.68" height="20.51"></rect><path d="M690.58,41.42v61.12h-20.47V20.52h-47.47V0h26.53c22.87,0,41.41,18.54,41.41,41.41Z"></path></g></svg>
     
   </footer>
 </div>
 </x-dc>
 <script type="text/x-dc" data-dc-script data-props='{"menubalk":{"editor":"enum","options":["Licht","Donker"],"default":"Licht","section":"Menubalk"},"logo":{"editor":"enum","options":["Navy","Oranje","Wit"],"default":"Navy","section":"Menubalk"},"$preview":{"width":1440,"height":7400}}'>
 class Component extends DCLogic {
+  openOfferte(e) {
+    if (e && e.preventDefault) e.preventDefault();
+    const ev = { currentTarget: e ? e.currentTarget : null, preventDefault() {} };
+    if (window.sclOfferte) { window.sclOfferte(ev); return; }
+    const s = document.createElement('script');
+    s.src = 'offerte.js?v=1';
+    s.onload = () => { if (window.sclOfferte) window.sclOfferte(ev); };
+    document.head.appendChild(s);
+  }
   driveIn(el) {
     if (!el || typeof IntersectionObserver === 'undefined' || !el.animate) return;
     if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
@@ -639,6 +649,7 @@ class Component extends DCLogic {
         this.staggerIn(el);
       },
       setHead: (el) => this.headInit(el),
+      openOfferte: (e) => this.openOfferte(e),
       fqD0: ((this.state && this.state.fqCat) || 0) === 0 ? 'flex' : 'none',
       fqA0: ((this.state && this.state.fqCat) || 0) === 0 ? 'is-active' : '',
       fqP0: ((this.state && this.state.fqCat) || 0) === 0 ? 'true' : 'false',
